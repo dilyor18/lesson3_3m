@@ -1,0 +1,5 @@
+APP_TITLE = "PyQt6 lesson 3 Project"
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+
